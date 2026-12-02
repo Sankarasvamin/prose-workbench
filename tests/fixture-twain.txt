@@ -1,0 +1,3 @@
+The synthetic river model grew narrower and deeper while its width changed.
+
+This exercise describes a fictional channel only.

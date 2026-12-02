@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>文采工坊 · Prose Workbench</title>
+    <link rel="stylesheet" href="/app.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="page-width identity">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              <path d="M2 2l7.586 7.586"/>
+              <circle cx="11" cy="11" r="2"/>
+            </svg>
+          </div>
+          <div>
+            <p class="wordmark">PROSE WORKBENCH · 0.5.3</p>
+            <h1>文采工坊</h1>
+          </div>
+        </div>
+        <div class="masthead-right">
+          <span class="local-pill">
+            <span class="local-dot" aria-hidden="true"></span>
+            <span class="local-note">英文原稿在本机处理</span>
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <section class="sheet source-sheet" id="source-section" aria-labelledby="source-title">
+        <form id="source-form" novalidate>
+          <div class="section-head">
+            <div>
+              <h2 id="source-title"><label for="source">英文原稿</label></h2>
+              <p id="source-help" class="muted input-help">可拖入一个 UTF-8 .txt 文件。⌘ / Ctrl + Enter 生成。</p>
+            </div>
+            <div class="actions">
+              <button type="button" id="example" class="btn-ghost">载入示例</button>
+              <button type="button" id="open-file">读取 .txt</button>
+              <input type="file" id="source-file" accept=".txt,text/plain" hidden>
+            </div>
+          </div>
+
+          <textarea id="source" lang="en" spellcheck="false"
+            placeholder="Paste your English draft here…" aria-describedby="source-help source-info"></textarea>
+
+          <div class="source-footer">
+            <p id="source-info">0 字符</p>
+            <button type="submit" class="primary" id="generate">生成方案和全文</button>
+          </div>
+
+          <details class="settings-drawer">
+            <summary>编辑设置</summary>
+            <div class="settings">
+              <div class="field">
+                <label for="max-chars">全文字符上限</label>
+                <input type="number" id="max-chars" min="1" max="40000" step="1" placeholder="不限">
+              </div>
+              <div class="field">
+                <label for="protected-terms">必须保留的名称或术语（每行一项）</label>
+                <textarea id="protected-terms" rows="3" placeholder="Project Atlas"></textarea>
+              </div>
+            </div>
+          </details>
+        </form>
+
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+
+        <aside class="corpus-panel" aria-label="本地文库状态">
+          <div class="corpus-head">
+            <div class="corpus-status-line">
+              <span class="corpus-dot" id="corpus-dot" aria-hidden="true"></span>
+              <p class="muted" id="corpus-state" role="status">正在检查本地文库。</p>
+            </div>
+            <button type="button" id="corpus-refresh" aria-describedby="corpus-state">刷新文库状态</button>
+          </div>
+          <details id="corpus-recovery" hidden>
+            <summary id="corpus-recovery-title">查看本地建库步骤</summary>
+            <div class="recovery-body">
+              <p id="corpus-recovery-lead"></p>
+              <div id="corpus-recovery-steps">
+                <p>保持工作台页面打开，在项目目录另开终端。</p>
+                <ol>
+                  <li id="corpus-step-init">
+                    若还没有 <code>corpus.local.json</code>，先创建配置并核对来源。
+                    <code class="terminal-command">python3 -m prose_workbench corpus init</code>
+                  </li>
+                  <li id="corpus-step-backup" hidden>
+                    若索引损坏，把实际语料目录里的 <code>index.json</code> 改为一个未被占用的备份文件名，保留同目录的 <code>cache/</code>。若目录无法访问，先检查路径和读写权限。
+                  </li>
+                  <li id="corpus-step-offline" hidden>
+                    配置包含所需来源且本机已有缓存时，先离线重建。
+                    <code class="terminal-command">python3 -m prose_workbench corpus build --config corpus.local.json --corpus-dir .workbench/corpus --offline</code>
+                  </li>
+                  <li>
+                    首次建库或缓存缺失时，核对配置的来源后联网建库。
+                    <code class="terminal-command">python3 -m prose_workbench corpus build --config corpus.local.json --corpus-dir .workbench/corpus</code>
+                    若终端提示某个缓存校验不符，先把对应缓存文件移到备份位置，再运行联网命令。
+                  </li>
+                </ol>
+                <p>使用自定义目录时，把 <code>--corpus-dir</code> 的值换成启动工作台时指定的路径。使用自定义配置时，也要替换 <code>--config</code> 的值。Windows 若没有 <code>python3</code>，可改用 <code>py -3</code>。</p>
+                <p>命令成功后，点击「刷新文库状态」。</p>
+              </div>
+              <p><a href="#generate" id="corpus-regenerate">回到原稿重新生成</a>，再核对采纳项。</p>
+            </div>
+          </details>
+        </aside>
+      </section>
+
+      <nav class="jump-bar" id="jump-bar" aria-label="快速跳转" hidden>
+        <a href="#source-section" class="jump-link">↑ 原稿区</a>
+        <a href="#results" class="jump-link">替换方案</a>
+        <a href="#draft-section" class="jump-link">↓ 编辑后全文</a>
+      </nav>
+
+      <div class="workbench-grid" id="workbench-grid">
+        <section class="sheet results-sheet" id="results" aria-labelledby="suggestions-title" hidden>
+          <div class="section-head">
+            <div>
+              <h2 id="suggestions-title">替换方案</h2>
+              <p id="review-info" class="muted"></p>
+            </div>
+            <div class="actions">
+              <button type="button" id="undo">撤销上一步</button>
+              <button type="button" id="clear-selection">全部取消</button>
+              <button type="button" id="download-table">下载清单 (.md)</button>
+            </div>
+          </div>
+          <div id="filter-controls" class="filter-controls" hidden>
+            <div class="kpi-strip" id="kpi-strip"></div>
+            <div class="filter-select-wrap">
+              <label for="suggestion-filter">显示</label>
+              <select id="suggestion-filter" aria-controls="suggestions">
+                <option value="all">全部候选</option>
+                <option value="included">已采纳</option>
+                <option value="attention">待核实 / 受限</option>
+              </select>
+            </div>
+          </div>
+          <div id="table-scroll" class="table-scroll" tabindex="0" aria-label="候选替换表">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">位置</th>
+                  <th scope="col">原文</th>
+                  <th scope="col">候选</th>
+                  <th scope="col">理由</th>
+                  <th scope="col">出处</th>
+                  <th scope="col">采纳状态</th>
+                </tr>
+              </thead>
+              <tbody id="suggestions"></tbody>
+            </table>
+          </div>
+          <p id="empty-table" class="empty-state" hidden>词库未命中可提议的片段，全文沿用原稿。</p>
+          <p id="empty-filter" class="empty-state" role="status" hidden>当前筛选没有候选。</p>
+        </section>
+
+        <section class="sheet draft-sheet" id="draft-section" aria-labelledby="draft-title" hidden>
+          <div class="section-head">
+            <div>
+              <h2 id="draft-title">编辑后全文</h2>
+              <p id="draft-info" class="muted"></p>
+            </div>
+            <div class="actions">
+              <button type="button" id="draft-toggle" aria-pressed="false" aria-controls="draft draft-diff">修订高亮</button>
+              <button type="button" id="copy-draft">复制全文</button>
+              <button type="button" class="primary" id="download-draft">下载成稿 (.txt)</button>
+            </div>
+          </div>
+          <p id="diff-note" class="muted diff-note" hidden>删除有删除线，新增有下划线。复制和下载使用编辑后全文。</p>
+          <pre id="draft" class="draft-text" lang="en" tabindex="0"></pre>
+          <pre id="draft-diff" class="draft-text" lang="en" tabindex="0" aria-describedby="diff-note" hidden></pre>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

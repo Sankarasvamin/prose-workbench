@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "origin": "fixture",
+  "sources": [
+    {
+      "id": "fixture-river",
+      "provider": "wikisource",
+      "work": "Synthetic river exercise",
+      "author": "Prose Workbench test fixtures",
+      "edition": "Synthetic fixture v1",
+      "edition_kind": "original",
+      "translator": null,
+      "language": "en",
+      "section": "Test section 1",
+      "url": "https://en.wikisource.org/w/index.php?title=Life_on_the_Mississippi/Chapter_1&oldid=15823479&action=render",
+      "citation_url": "https://example.invalid/fixtures/fixture-river",
+      "format": "text",
+      "max_bytes": 4096,
+      "sha256": "095d9b0b24d5a741dd017b41558d1b2a7d6edd2f20353b3bf8193642aafb6c03",
+      "fixture": "fixture-twain.txt",
+      "reuse": {
+        "basis": "Project-original synthetic test fixture",
+        "territory": "Test fixture",
+        "allowed_use": "Offline testing",
+        "notice_url": "https://example.invalid/fixtures",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "fixture-record",
+      "provider": "standard-ebooks",
+      "work": "Synthetic records exercise",
+      "author": "Prose Workbench test fixtures",
+      "edition": "Synthetic fixture v1",
+      "edition_kind": "original",
+      "translator": null,
+      "language": "en",
+      "section": "Test section 1",
+      "url": "https://raw.githubusercontent.com/standardebooks/jane-austen_persuasion/2fbac8327acc0e7dad4ae362f8b6ed6d1dcd69b5/src/epub/text/chapter-1.xhtml",
+      "citation_url": "https://example.invalid/fixtures/fixture-record",
+      "format": "html",
+      "max_bytes": 4096,
+      "sha256": "b0867461df37f641c4328cb2228026d702459816621d57af67e8d6ac019e331c",
+      "fixture": "fixture-austen.xhtml",
+      "reuse": {
+        "basis": "Project-original synthetic test fixture",
+        "territory": "Test fixture",
+        "allowed_use": "Offline testing",
+        "notice_url": "https://example.invalid/fixtures",
+        "checked_on": "2026-12-02"
+      }
+    }
+  ]
+}

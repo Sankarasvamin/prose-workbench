@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+.coverage
+.DS_Store
+.workbench/
+corpus.local*.json
+corpus-cache/
+drafts/
+private/
+outputs/
+exports/
+*.source

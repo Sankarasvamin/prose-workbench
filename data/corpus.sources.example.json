@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "origin": "public",
+  "sources": [
+    {
+      "id": "twain-ms-ch1",
+      "provider": "wikisource",
+      "work": "Life on the Mississippi",
+      "author": "Mark Twain",
+      "edition": "1883 英文原版，维基文库修订 15823479",
+      "edition_kind": "original",
+      "translator": null,
+      "language": "en",
+      "section": "Chapter I · The River and its History",
+      "url": "https://en.wikisource.org/w/index.php?title=Life_on_the_Mississippi/Chapter_1&oldid=15823479&action=render",
+      "citation_url": "https://en.wikisource.org/w/index.php?title=Life_on_the_Mississippi/Chapter_1&oldid=15823479",
+      "format": "html",
+      "max_bytes": 200000,
+      "sha256": "551948d8fad31a743db180338a02acc3a393579e28cf491095df0aa4a028886f",
+      "reuse": {
+        "basis": "1883 年原作在美国为公版；转录使用参照英文维基文库版权政策",
+        "territory": "US; verify applicable local rights elsewhere",
+        "allowed_use": "local literary analysis and source verification; cite edition and source",
+        "notice_url": "https://en.wikisource.org/wiki/Wikisource:Copyright_policy",
+        "checked_on": "2026-12-02"
+      }
+    },
+    {
+      "id": "austen-persuasion-ch1",
+      "provider": "standard-ebooks",
+      "work": "Persuasion",
+      "author": "Jane Austen",
+      "edition": "Standard Ebooks 英文原版转录，Git 2fbac8327acc0e7dad4ae362f8b6ed6d1dcd69b5",
+      "edition_kind": "original",
+      "translator": null,
+      "language": "en",
+      "section": "Chapter I",
+      "url": "https://raw.githubusercontent.com/standardebooks/jane-austen_persuasion/2fbac8327acc0e7dad4ae362f8b6ed6d1dcd69b5/src/epub/text/chapter-1.xhtml",
+      "citation_url": "https://github.com/standardebooks/jane-austen_persuasion/blob/2fbac8327acc0e7dad4ae362f8b6ed6d1dcd69b5/src/epub/text/chapter-1.xhtml",
+      "format": "html",
+      "max_bytes": 100000,
+      "sha256": "b26e7fbcabfa44c1435dad0ce5d6741f066deaa2d614de8d0001e4c7fc1aae22",
+      "reuse": {
+        "basis": "该出版页标注美国版权限制已届满；Standard Ebooks 自有贡献以 CC0 发布",
+        "territory": "US; verify applicable local rights elsewhere",
+        "allowed_use": "local literary analysis and source verification; cite edition and source",
+        "notice_url": "https://standardebooks.org/ebooks/jane-austen/persuasion",
+        "checked_on": "2026-12-02"
+      }
+    }
+  ]
+}

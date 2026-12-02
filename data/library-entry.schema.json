@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/prose-workbench/library-entry.schema.json",
+  "title": "Prose Workbench Library Entry",
+  "description": "Metadata for one rights-reviewed source or project-original text. The schema stores metadata, not permission by itself.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "author",
+    "language",
+    "source_type",
+    "locator",
+    "provenance",
+    "rights",
+    "ingestion"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]+$"
+    },
+    "title": {"type": "string", "minLength": 1},
+    "author": {"type": "string", "minLength": 1},
+    "translator": {"type": ["string", "null"]},
+    "language": {
+      "type": "string",
+      "description": "BCP 47 language tag, such as en or zh-Hans.",
+      "minLength": 2
+    },
+    "source_type": {
+      "enum": ["source_excerpt", "user_authorized", "project_original"]
+    },
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["edition", "chapter_or_section", "source_url"],
+      "properties": {
+        "edition": {"type": "string", "minLength": 1},
+        "publisher": {"type": ["string", "null"]},
+        "publication_year": {"type": ["integer", "null"], "minimum": 0},
+        "chapter_or_section": {"type": "string", "minLength": 1},
+        "page_or_position": {"type": ["string", "null"]},
+        "source_url": {"type": ["string", "null"], "format": "uri"}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["recorded_by", "recorded_at", "content_sha256"],
+      "properties": {
+        "recorded_by": {"type": "string", "minLength": 1},
+        "recorded_at": {"type": "string", "format": "date"},
+        "content_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "original_work_status",
+        "edition_status",
+        "translation_status",
+        "scope",
+        "territories",
+        "distribution_allowed",
+        "verified_by",
+        "verified_at"
+      ],
+      "properties": {
+        "status": {
+          "enum": ["verified_public_domain", "licensed", "user_authorized", "project_original"]
+        },
+        "original_work_status": {"type": "string", "minLength": 1},
+        "edition_status": {"type": "string", "minLength": 1},
+        "translation_status": {
+          "type": "string",
+          "description": "Must be reviewed separately from the original work; use not_applicable only when no translation is involved.",
+          "minLength": 1
+        },
+        "license_name": {"type": ["string", "null"]},
+        "evidence_url": {"type": ["string", "null"], "format": "uri"},
+        "scope": {"type": "string", "minLength": 1},
+        "territories": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "distribution_allowed": {"type": "boolean"},
+        "verified_by": {"type": "string", "minLength": 1},
+        "verified_at": {"type": "string", "format": "date"},
+        "expires_at": {"type": ["string", "null"], "format": "date"},
+        "notes": {"type": ["string", "null"]}
+      }
+    },
+    "ingestion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["local_content_path", "char_count", "review_status"],
+      "properties": {
+        "local_content_path": {"type": ["string", "null"]},
+        "char_count": {"type": "integer", "minimum": 0},
+        "review_status": {"enum": ["draft", "rights_reviewed", "approved", "rejected"]},
+        "allowed_uses": {
+          "type": "array",
+          "items": {"enum": ["analysis", "technique_derivation", "local_search", "redistribution"]},
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

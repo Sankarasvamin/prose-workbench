@@ -1,0 +1,725 @@
+{
+  "version": "0.1.0",
+  "description": "Small synthetic seed lexicon. Entries are project-original examples, not quotations from literary works.",
+  "entries": [
+    {
+      "id": "motivation_gradual_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "made me want to pursue this work", "case_sensitive": false},
+      "original": "made me want to pursue this work",
+      "candidate": "gradually drew me toward this work",
+      "category": "motivation_as_process",
+      "applicability": ["Use only if interest genuinely developed over time."],
+      "counterexamples": ["Do not imply a gradual timeline when the decision was immediate."],
+      "protected_terms": [],
+      "rationale": "Frames motivation as a process instead of a sudden generic declaration.",
+      "source": {"type": "original_candidate", "technique_id": "motivation_as_process", "work_id": null},
+      "risk": "high",
+      "review_status": "needs_author_review",
+      "requires_author_evidence": true
+    },
+    {
+      "id": "noun_chain_actions_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "supplier development, product selection, and pricing", "case_sensitive": false},
+      "original": "supplier development, product selection, and pricing",
+      "candidate": "developing supplier relationships, choosing what to offer, and deciding how to price it",
+      "category": "noun_chain_to_actions",
+      "applicability": ["Use when the nouns describe actions rather than fixed labels."],
+      "counterexamples": ["Keep official program, product, or legal terminology unchanged."],
+      "protected_terms": ["supplier"],
+      "rationale": "Turns a compressed noun list into actions that are easier to follow.",
+      "source": {"type": "original_candidate", "technique_id": "noun_chain_to_actions", "work_id": null},
+      "risk": "medium",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "condition_change_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "evaluate which approaches work in different settings", "case_sensitive": false},
+      "original": "evaluate which approaches work in different settings",
+      "candidate": "see what works in different settings",
+      "category": "test_under_change",
+      "applicability": ["Use when 'different settings' is intentionally general."],
+      "counterexamples": ["Do not remove a named jurisdiction, market, or experimental condition."],
+      "protected_terms": [],
+      "rationale": "Shortens the assessment while preserving the different settings.",
+      "source": {"type": "original_candidate", "technique_id": "test_under_change", "work_id": null},
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "abstract_process_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "strong demand alone does not make an offering viable", "case_sensitive": false},
+      "original": "strong demand alone does not make an offering viable",
+      "candidate": "strong demand does not show what will happen between purchase and delivery",
+      "category": "abstract_claim_to_observable_process",
+      "applicability": ["Use only if purchase and delivery are the real constraints under discussion."],
+      "counterexamples": ["Reject when the relevant constraint was cost, regulation, retention, or something else."],
+      "protected_terms": [],
+      "rationale": "Offers a process-shaped question, but the added process must be verified by the author.",
+      "source": {"type": "original_candidate", "technique_id": "abstract_claim_to_observable_process", "work_id": null},
+      "risk": "high",
+      "review_status": "needs_author_review",
+      "requires_author_evidence": true
+    },
+    {
+      "id": "scale_drift_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "design a process that can grow", "case_sensitive": false},
+      "original": "design a process that can grow",
+      "candidate": "design a process people choose to use again",
+      "category": "semantic_drift_counterexample",
+      "applicability": ["Only after the author confirms that repeat use, not scale, is the intended outcome."],
+      "counterexamples": ["Scaling capacity and repeat use are not interchangeable."],
+      "protected_terms": [],
+      "rationale": "Demonstrates a tempting but meaning-changing rewrite; it is intentionally marked high risk.",
+      "source": {"type": "original_candidate", "technique_id": "keep_original", "work_id": null},
+      "risk": "high",
+      "review_status": "needs_author_review",
+      "requires_author_evidence": true
+    },
+    {
+      "id": "rhythm_compact_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "in order to determine whether the approach would remain effective under changing local conditions", "case_sensitive": false},
+      "original": "in order to determine whether the approach would remain effective under changing local conditions",
+      "candidate": "to see whether the approach would still work when local conditions change",
+      "category": "test_under_change",
+      "applicability": ["Use when no named condition is lost."],
+      "counterexamples": ["Keep exact regulatory or experimental conditions when they matter."],
+      "protected_terms": ["local conditions"],
+      "rationale": "Removes scaffolding while retaining the conditional test.",
+      "source": {"type": "original_candidate", "technique_id": "test_under_change", "work_id": null},
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "nominal_review_001",
+      "enabled": true,
+      "match": {"type": "literal", "text": "carried out a review of", "case_sensitive": false},
+      "original": "carried out a review of",
+      "candidate": "reviewed",
+      "category": "noun_chain_to_actions",
+      "applicability": ["The phrase describes directly reviewing an object."],
+      "counterexamples": ["Keep the phrase if it is a formal title or part of a protected quotation."],
+      "protected_terms": [],
+      "rationale": "States the same action as a verb and leaves the object and its details in place.",
+      "source": {"type": "original_candidate", "technique_id": "noun_chain_to_actions", "work_id": null},
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "time_frame_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "at the time of sunrise",
+        "case_sensitive": false
+      },
+      "original": "at the time of sunrise",
+      "candidate": "at sunrise",
+      "category": "time_frame",
+      "applicability": [
+        "Keeps the same time of day in a shorter phrase."
+      ],
+      "counterexamples": [
+        "Keep stated dates, exact hours, or a longer duration."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the same time of day in a shorter phrase.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "time_frame",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "direct_reply_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "gave a reply to",
+        "case_sensitive": false
+      },
+      "original": "gave a reply to",
+      "candidate": "replied to",
+      "category": "direct_reply",
+      "applicability": [
+        "Keeps the speaker and recipient, and states the act as a verb."
+      ],
+      "counterexamples": [
+        "Keep exact speech, quoted wording and the person who spoke."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the speaker and recipient, and states the act as a verb.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "direct_reply",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "decision_action_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "came to the decision to",
+        "case_sensitive": false
+      },
+      "original": "came to the decision to",
+      "candidate": "decided to",
+      "category": "decision_action",
+      "applicability": [
+        "Preserves the decision and the following action."
+      ],
+      "counterexamples": [
+        "Use only for a decision already made, with its decision-maker unchanged."
+      ],
+      "protected_terms": [],
+      "rationale": "Preserves the decision and the following action.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "decision_action",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "attempt_outcome_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "made an attempt to",
+        "case_sensitive": false
+      },
+      "original": "made an attempt to",
+      "candidate": "tried to",
+      "category": "attempt_outcome",
+      "applicability": [
+        "Keeps the action as an attempt without implying success."
+      ],
+      "counterexamples": [
+        "Keep completion and failure statements separate from the attempt."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the action as an attempt without implying success.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "attempt_outcome",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "named_account_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "gives an account of",
+        "case_sensitive": false
+      },
+      "original": "gives an account of",
+      "candidate": "describes",
+      "category": "named_account",
+      "applicability": [
+        "Shortens the reporting phrase while retaining its subject."
+      ],
+      "counterexamples": [
+        "Keep the named source and any direct quotation."
+      ],
+      "protected_terms": [],
+      "rationale": "Shortens the reporting phrase while retaining its subject.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "named_account",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "end_of_process_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "came to an end",
+        "case_sensitive": false
+      },
+      "original": "came to an end",
+      "candidate": "ended",
+      "category": "end_of_process",
+      "applicability": [
+        "Keeps the end of the same process and any stated time."
+      ],
+      "counterexamples": [
+        "Do not imply an end if the original describes a pause or decline."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the end of the same process and any stated time.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "end_of_process",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "directional_action_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "made a movement toward",
+        "case_sensitive": false
+      },
+      "original": "made a movement toward",
+      "candidate": "moved toward",
+      "category": "directional_action",
+      "applicability": [
+        "Keeps the direction of movement, with the destination in place."
+      ],
+      "counterexamples": [
+        "Retain descriptions of force, speed, distance, or arrival."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the direction of movement, with the destination in place.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "directional_action",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "intention_status_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "had plans to",
+        "case_sensitive": false
+      },
+      "original": "had plans to",
+      "candidate": "planned to",
+      "category": "intention_status",
+      "applicability": [
+        "Keeps the action in the realm of planning."
+      ],
+      "counterexamples": [
+        "Keep any separate assertion about whether or when the plan happened."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the action in the realm of planning.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "intention_status",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "written_record_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "made a written note of",
+        "case_sensitive": false
+      },
+      "original": "made a written note of",
+      "candidate": "wrote down",
+      "category": "written_record",
+      "applicability": [
+        "Preserves that the information was put in writing."
+      ],
+      "counterexamples": [
+        "Keep names, dates, and the distinction between noticing and writing."
+      ],
+      "protected_terms": [],
+      "rationale": "Preserves that the information was put in writing.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "written_record",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "weighing_options_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "gave consideration to",
+        "case_sensitive": false
+      },
+      "original": "gave consideration to",
+      "candidate": "considered",
+      "category": "weighing_options",
+      "applicability": [
+        "Keeps the act of considering without asserting approval."
+      ],
+      "counterexamples": [
+        "Do not turn a tentative evaluation into a recommendation or decision."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the act of considering without asserting approval.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "weighing_options",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "proposal_vs_decision_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "put forward the idea of",
+        "case_sensitive": false
+      },
+      "original": "put forward the idea of",
+      "candidate": "proposed",
+      "category": "proposal_vs_decision",
+      "applicability": [
+        "Expresses a suggestion in a verb without implying acceptance."
+      ],
+      "counterexamples": [
+        "Review whether the object is the thing proposed or simply the topic of discussion."
+      ],
+      "protected_terms": [],
+      "rationale": "Expresses a suggestion in a verb without implying acceptance.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "proposal_vs_decision",
+        "work_id": null
+      },
+      "risk": "medium",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "attributed_inference_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "drew the conclusion that",
+        "case_sensitive": false
+      },
+      "original": "drew the conclusion that",
+      "candidate": "concluded that",
+      "category": "attributed_inference",
+      "applicability": [
+        "Keeps the sentence as the actor's conclusion."
+      ],
+      "counterexamples": [
+        "Keep the observer, evidence and any uncertainty markers."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the sentence as the actor's conclusion.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "attributed_inference",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "spatial_relation_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "was immediately next to",
+        "case_sensitive": false
+      },
+      "original": "was immediately next to",
+      "candidate": "was directly beside",
+      "category": "spatial_relation",
+      "applicability": [
+        "Preserves immediate adjacency in a shorter location phrase."
+      ],
+      "counterexamples": [
+        "Use for physical placement; keep exact directions and measurements."
+      ],
+      "protected_terms": [],
+      "rationale": "Preserves immediate adjacency in a shorter location phrase.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "spatial_relation",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "explicit_distinction_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "made a distinction between",
+        "case_sensitive": false
+      },
+      "original": "made a distinction between",
+      "candidate": "distinguished between",
+      "category": "explicit_distinction",
+      "applicability": [
+        "Keeps both objects of the contrast in the sentence."
+      ],
+      "counterexamples": [
+        "Retain the full contrast, including its exceptions."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps both objects of the contrast in the sentence.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "explicit_distinction",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "factual_hedge_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "there is a possibility that",
+        "case_sensitive": false
+      },
+      "original": "there is a possibility that",
+      "candidate": "it is possible that",
+      "category": "factual_hedge",
+      "applicability": [
+        "Keeps the claim explicitly possible, not certain."
+      ],
+      "counterexamples": [
+        "Preserve any limits, evidence, or attribution attached to the possibility."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps the claim explicitly possible, not certain.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "factual_hedge",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "repeat_observation_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "encountered on several occasions",
+        "case_sensitive": false
+      },
+      "original": "encountered on several occasions",
+      "candidate": "encountered several times",
+      "category": "repeat_observation",
+      "applicability": [
+        "Retains the recurrence and avoids adding a count."
+      ],
+      "counterexamples": [
+        "Do not smooth away a precise number or frequency."
+      ],
+      "protected_terms": [],
+      "rationale": "Retains the recurrence and avoids adding a count.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "repeat_observation",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "lasting_consequence_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "had a continuing effect on",
+        "case_sensitive": false
+      },
+      "original": "had a continuing effect on",
+      "candidate": "continued to affect",
+      "category": "lasting_consequence",
+      "applicability": [
+        "Preserves the existing, continuing effect and its object."
+      ],
+      "counterexamples": [
+        "Keep the actor and any qualifications on the effect."
+      ],
+      "protected_terms": [],
+      "rationale": "Preserves the existing, continuing effect and its object.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "lasting_consequence",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "abstract_claim_to_observable_process_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "made a comparison between",
+        "case_sensitive": false
+      },
+      "original": "made a comparison between",
+      "candidate": "compared",
+      "category": "abstract_claim_to_observable_process",
+      "applicability": [
+        "Keeps both items of the comparison and leaves measurements in the surrounding text."
+      ],
+      "counterexamples": [
+        "Use with both objects stated; preserve numbers and units."
+      ],
+      "protected_terms": [],
+      "rationale": "Keeps both items of the comparison and leaves measurements in the surrounding text.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "abstract_claim_to_observable_process",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "motivation_as_process_literal_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "was of the opinion that",
+        "case_sensitive": false
+      },
+      "original": "was of the opinion that",
+      "candidate": "thought that",
+      "category": "motivation_as_process",
+      "applicability": [
+        "Presents the view as the person's opinion without making it an established fact."
+      ],
+      "counterexamples": [
+        "Keep the person who holds the opinion and any qualifiers."
+      ],
+      "protected_terms": [],
+      "rationale": "Presents the view as the person's opinion without making it an established fact.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "motivation_as_process",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false
+    },
+    {
+      "id": "corpus_comparison_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "performed a comparison of",
+        "case_sensitive": false
+      },
+      "original": "performed a comparison of",
+      "candidate": "compared",
+      "category": "abstract_claim_to_observable_process",
+      "applicability": [
+        "Uses a direct comparison verb and keeps the compared objects, quantities and limits in the sentence."
+      ],
+      "counterexamples": [
+        "Use only for a comparison already performed. Keep both sides and every stated measurement."
+      ],
+      "protected_terms": [],
+      "rationale": "Uses a direct comparison verb and keeps the compared objects, quantities and limits in the sentence.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "abstract_claim_to_observable_process",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false,
+      "corpus_dependency": {
+        "source_id": "twain-ms-ch1",
+        "source_sha256": "551948d8fad31a743db180338a02acc3a393579e28cf491095df0aa4a028886f",
+        "paragraph_sha256": "122354cc3ea739ff0a04cdbb1afe9777cae1627cc32d1c12f1ce99c1c4be3b48",
+        "terms": [
+          "narrower",
+          "deeper",
+          "width"
+        ]
+      }
+    },
+    {
+      "id": "corpus_written_correction_001",
+      "enabled": true,
+      "match": {
+        "type": "literal",
+        "text": "made a correction to the written record",
+        "case_sensitive": false
+      },
+      "original": "made a correction to the written record",
+      "candidate": "corrected the written record",
+      "category": "written_record",
+      "applicability": [
+        "Names the action directly while keeping the written record and its subject."
+      ],
+      "counterexamples": [
+        "Keep formal titles and direct quotations. Do not change a proposed correction into one already made."
+      ],
+      "protected_terms": [],
+      "rationale": "Names the action directly while keeping the written record and its subject.",
+      "source": {
+        "type": "original_candidate",
+        "technique_id": "written_record",
+        "work_id": null
+      },
+      "risk": "low",
+      "review_status": "draft",
+      "requires_author_evidence": false,
+      "corpus_dependency": {
+        "source_id": "austen-persuasion-ch1",
+        "source_sha256": "b26e7fbcabfa44c1435dad0ce5d6741f066deaa2d614de8d0001e4c7fc1aae22",
+        "paragraph_sha256": "b00e965588e7f2b2d819b379bbc74b60e01090783c201f46349840331e3af0d7",
+        "terms": [
+          "family",
+          "paragraph"
+        ]
+      }
+    }
+  ]
+}

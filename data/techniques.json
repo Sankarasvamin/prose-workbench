@@ -1,0 +1,669 @@
+{
+  "version": "0.1.0",
+  "source_policy": "These are derived editing techniques written for this project, not quotations or imitations of literary works.",
+  "techniques": [
+    {
+      "id": "motivation_as_process",
+      "name_zh": "动机写成形成过程",
+      "intent": "Replace an abrupt declaration of interest with a gradual shift only when the author's evidence supports that timeline.",
+      "applicability": ["The draft compresses several real observations into one abrupt claim."],
+      "counterexamples": ["The decision really occurred at one identifiable moment.", "No timeline evidence is available."],
+      "protected_items": ["time", "causality", "uncertainty"],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Persuasion",
+        "author": "Jane Austen",
+        "edition": "1818 title-page edition, Wikisource",
+        "section": "Chapter IV",
+        "url": "https://en.wikisource.org/wiki/Persuasion/Chapter_IV",
+        "observation": "The retrospective account follows Anne's attachment, the reasons she yields, and the later change of feeling as separate stages.",
+        "locator": "Chapter_IV",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "noun_chain_to_actions",
+      "name_zh": "名词串改成动作",
+      "intent": "Turn stacked process nouns into explicit actions and relationships.",
+      "applicability": ["A list of abstract nouns hides who does what."],
+      "counterexamples": ["The terms are fixed legal, academic, or product labels."],
+      "protected_items": ["terminology", "responsibility", "scope"],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Treasure Island",
+        "author": "Robert Louis Stevenson",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter I",
+        "url": "https://en.wikisource.org/wiki/Treasure_Island_%281883%29/Chapter_1",
+        "observation": "The inn arrival advances through a short sequence of observable actions with explicit agents.",
+        "locator": "Chapter_1",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "abstract_claim_to_observable_process",
+      "name_zh": "抽象判断落到可观察过程",
+      "intent": "Ask which real step, constraint, or outcome supports an abstract conclusion.",
+      "applicability": ["The author can provide a true, specific observation."],
+      "counterexamples": ["The proposed scene was not observed.", "The candidate invents operational detail."],
+      "protected_items": ["evidence", "causality", "responsibility"],
+      "source_type": "derived_technique",
+      "risk": "high",
+      "reference": {
+        "work": "Life on the Mississippi",
+        "author": "Mark Twain",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter I, The River and its History",
+        "url": "https://en.wikisource.org/wiki/Life_on_the_Mississippi/Chapter_1",
+        "observation": "The narrator supports a broad description with specific measurements and comparisons.",
+        "locator": "Chapter_1",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "test_under_change",
+      "name_zh": "用条件变化检查表达",
+      "intent": "Use a shorter condition-change structure when it preserves the original test and scope.",
+      "applicability": ["The sentence repeats test/effectiveness/local-condition abstractions."],
+      "counterexamples": ["The named local condition is itself a material fact."],
+      "protected_items": ["conditions", "negation", "causality"],
+      "source_type": "derived_technique",
+      "risk": "low"
+    },
+    {
+      "id": "do_not_upgrade_status",
+      "name_zh": "不升级身份或职责",
+      "intent": "Prevent observation, assistance, participation, ownership, employment, and leadership from being treated as interchangeable.",
+      "applicability": ["Any sentence describing the author's role or status."],
+      "counterexamples": ["None; status changes always require author confirmation."],
+      "protected_items": ["responsibility", "employment_status", "time"],
+      "source_type": "derived_technique",
+      "risk": "high"
+    },
+    {
+      "id": "keep_original",
+      "name_zh": "允许保持原样",
+      "intent": "Prefer no edit when a candidate is less precise or depends on missing evidence.",
+      "applicability": ["Every editing pass."],
+      "counterexamples": [],
+      "protected_items": ["all_facts"],
+      "source_type": "derived_technique",
+      "risk": "low"
+    },
+    {
+      "id": "time_frame",
+      "name_zh": "时间先落位",
+      "intent": "Keeps the same time of day in a shorter phrase.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep stated dates, exact hours, or a longer duration."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Treasure Island",
+        "author": "Robert Louis Stevenson",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter II",
+        "url": "https://en.wikisource.org/wiki/Treasure_Island_%281883%29/Chapter_2",
+        "observation": "The visitor is introduced after the narrator fixes the time of day and cold setting.",
+        "locator": "Chapter_2",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "direct_reply",
+      "name_zh": "直写回应动作",
+      "intent": "Keeps the speaker and recipient, and states the act as a verb.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep exact speech, quoted wording and the person who spoke."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Treasure Island",
+        "author": "Robert Louis Stevenson",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter III",
+        "url": "https://en.wikisource.org/wiki/Treasure_Island_%281883%29/Chapter_3",
+        "observation": "Jim's answer follows the offer directly, with speakers identifiable at each turn.",
+        "locator": "Chapter_3",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "decision_action",
+      "name_zh": "把决定写成动词",
+      "intent": "Preserves the decision and the following action.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Use only for a decision already made, with its decision-maker unchanged."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Treasure Island",
+        "author": "Robert Louis Stevenson",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter IV",
+        "url": "https://en.wikisource.org/wiki/Treasure_Island_%281883%29/Chapter_4",
+        "observation": "The household weighs the neighbours' reluctance and then settles on what to do about the chest.",
+        "locator": "Chapter_4",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "attempt_outcome",
+      "name_zh": "保留尝试与结果的区别",
+      "intent": "Keeps the action as an attempt without implying success.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep completion and failure statements separate from the attempt."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Treasure Island",
+        "author": "Robert Louis Stevenson",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter V",
+        "url": "https://en.wikisource.org/wiki/Treasure_Island_%281883%29/Chapter_5",
+        "observation": "The onlookers hear orders and see searches before learning what the efforts recovered.",
+        "locator": "Chapter_5",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "named_account",
+      "name_zh": "保留叙述归属",
+      "intent": "Shortens the reporting phrase while retaining its subject.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep the named source and any direct quotation."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Life on the Mississippi",
+        "author": "Mark Twain",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter II",
+        "url": "https://en.wikisource.org/wiki/Life_on_the_Mississippi/Chapter_2",
+        "observation": "The expedition's river passage is told with an explicit attribution to Parkman's account.",
+        "locator": "Chapter_2",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "end_of_process",
+      "name_zh": "用短动词交代过程结束",
+      "intent": "Keeps the end of the same process and any stated time.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Do not imply an end if the original describes a pause or decline."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Life on the Mississippi",
+        "author": "Mark Twain",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter III",
+        "url": "https://en.wikisource.org/wiki/Life_on_the_Mississippi/Chapter_3",
+        "observation": "The narration separates early keelboat trade, the transition, and its eventual end.",
+        "locator": "Chapter_3",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "directional_action",
+      "name_zh": "优先写清移动方向",
+      "intent": "Keeps the direction of movement, with the destination in place.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Retain descriptions of force, speed, distance, or arrival."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Life on the Mississippi",
+        "author": "Mark Twain",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter IV",
+        "url": "https://en.wikisource.org/wiki/Life_on_the_Mississippi/Chapter_4",
+        "observation": "The steamboat landing becomes a scene through distinct movements of people and freight.",
+        "locator": "Chapter_4",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "intention_status",
+      "name_zh": "意图与已做之事分开",
+      "intent": "Keeps the action in the realm of planning.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep any separate assertion about whether or when the plan happened."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Life on the Mississippi",
+        "author": "Mark Twain",
+        "edition": "1883 Wikisource edition",
+        "section": "Chapter V",
+        "url": "https://en.wikisource.org/wiki/Life_on_the_Mississippi/Chapter_5",
+        "observation": "The novice's desire to be noticed is kept separate from the mate's actual response.",
+        "locator": "Chapter_5",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "written_record",
+      "name_zh": "明确记录动作",
+      "intent": "Preserves that the information was put in writing.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep names, dates, and the distinction between noticing and writing."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Persuasion",
+        "author": "Jane Austen",
+        "edition": "1818 title-page edition, Wikisource",
+        "section": "Chapter I",
+        "url": "https://en.wikisource.org/wiki/Persuasion/Chapter_I",
+        "observation": "Sir Walter's character is revealed through the entries he personally adds to the family record.",
+        "locator": "Chapter_I",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "weighing_options",
+      "name_zh": "让权衡动作更集中",
+      "intent": "Keeps the act of considering without asserting approval.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Do not turn a tentative evaluation into a recommendation or decision."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Persuasion",
+        "author": "Jane Austen",
+        "edition": "1818 title-page edition, Wikisource",
+        "section": "Chapter II",
+        "url": "https://en.wikisource.org/wiki/Persuasion/Chapter_II",
+        "observation": "The passage contrasts Lady Russell's deliberation with Anne's stricter choices about retrenchment.",
+        "locator": "Chapter_II",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "proposal_vs_decision",
+      "name_zh": "把提议与定案区分",
+      "intent": "Expresses a suggestion in a verb without implying acceptance.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Review whether the object is the thing proposed or simply the topic of discussion."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "medium",
+      "reference": {
+        "work": "Persuasion",
+        "author": "Jane Austen",
+        "edition": "1818 title-page edition, Wikisource",
+        "section": "Chapter III",
+        "url": "https://en.wikisource.org/wiki/Persuasion/Chapter_III",
+        "observation": "Shepherd's conditional recommendation is presented alongside Sir Walter's noncommittal reply.",
+        "locator": "Chapter_III",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "attributed_inference",
+      "name_zh": "把推断留给作出推断的人",
+      "intent": "Keeps the sentence as the actor's conclusion.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep the observer, evidence and any uncertainty markers."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Great Expectations",
+        "author": "Charles Dickens",
+        "edition": "1890 Collier edition, Wikisource",
+        "section": "Chapter I",
+        "url": "https://en.wikisource.org/wiki/Great_Expectations_%281890%29/Chapter_I",
+        "observation": "Pip names the records he read and distinguishes those marks from what he inferred from them.",
+        "locator": "Chapter_I",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "spatial_relation",
+      "name_zh": "用位置关系锚定细节",
+      "intent": "Preserves immediate adjacency in a shorter location phrase.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Use for physical placement; keep exact directions and measurements."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Great Expectations",
+        "author": "Charles Dickens",
+        "edition": "1890 Collier edition, Wikisource",
+        "section": "Chapter II",
+        "url": "https://en.wikisource.org/wiki/Great_Expectations_%281890%29/Chapter_II",
+        "observation": "The forge is located relative to the house before the characters' evening exchange.",
+        "locator": "Chapter_II",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "explicit_distinction",
+      "name_zh": "明确保留对照项",
+      "intent": "Keeps both objects of the contrast in the sentence.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Retain the full contrast, including its exceptions."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Great Expectations",
+        "author": "Charles Dickens",
+        "edition": "1890 Collier edition, Wikisource",
+        "section": "Chapter III",
+        "url": "https://en.wikisource.org/wiki/Great_Expectations_%281890%29/Chapter_III",
+        "observation": "The narrator first sees what the two men share and then identifies a feature that distinguishes them.",
+        "locator": "Chapter_III",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "factual_hedge",
+      "name_zh": "保留推测的强度",
+      "intent": "Keeps the claim explicitly possible, not certain.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Preserve any limits, evidence, or attribution attached to the possibility."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "The House of Mirth",
+        "author": "Edith Wharton",
+        "edition": "1905 Wikisource edition",
+        "section": "Book I, Chapter 1",
+        "url": "https://en.wikisource.org/wiki/The_House_of_Mirth/Book_1/Chapter_1",
+        "observation": "Selden's observations at the station lead to possibilities about Lily's purpose rather than knowledge of it.",
+        "locator": "Chapter_1",
+        "edition_kind": "original",
+        "translator": null,
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "repeat_observation",
+      "name_zh": "写重复观察而非笼统印象",
+      "intent": "Retains the recurrence and avoids adding a count.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Do not smooth away a precise number or frequency."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "The Lady with the Dog",
+        "author": "Anton Chekhov",
+        "edition": "The Tales of Chekhov, volume 3, Wikisource",
+        "section": "Story opening, part I",
+        "url": "https://en.wikisource.org/wiki/The_Tales_of_Chekhov/Volume_3/The_Lady_with_the_Dog",
+        "observation": "The opening renews the encounter in several places before drawing any conclusion about the visitor.",
+        "locator": "The_Lady_with_the_Dog",
+        "edition_kind": "translation",
+        "translator": "Constance Garnett",
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    },
+    {
+      "id": "lasting_consequence",
+      "name_zh": "写清已经发生的持续影响",
+      "intent": "Preserves the existing, continuing effect and its object.",
+      "applicability": [
+        "Apply the technique to facts already present in the author's sentence."
+      ],
+      "counterexamples": [
+        "Keep the actor and any qualifications on the effect."
+      ],
+      "protected_items": [
+        "meaning",
+        "actor",
+        "quantity",
+        "certainty"
+      ],
+      "source_type": "derived_technique",
+      "risk": "low",
+      "reference": {
+        "work": "Anna Karenina",
+        "author": "Leo Tolstoy",
+        "edition": "1901 Garnett translation, Wikisource transcription",
+        "section": "Part One, Chapter 1",
+        "url": "https://en.wikisource.org/wiki/Anna_Karenina_%28Garnett%29/Part_One/Chapter_1",
+        "observation": "The opening locates continuing effects of the quarrel in distinct members of the household.",
+        "locator": "Chapter_1",
+        "edition_kind": "translation",
+        "translator": "Constance Garnett",
+        "verified_on": "2026-12-02",
+        "reuse_scope": "reference_only",
+        "reuse_territory": "full_text_rights_not_assessed"
+      }
+    }
+  ]
+}
